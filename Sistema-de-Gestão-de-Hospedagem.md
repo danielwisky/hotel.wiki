@@ -1,1 +1,0 @@
-O Sistema de Gestão de Hospedagem será utilizado na ministração de um curso aonde criaremos um projeto do zero.
