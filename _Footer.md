@@ -1,1 +1,1 @@
-Footer
+Sistema de Gestão de Hospedagem
